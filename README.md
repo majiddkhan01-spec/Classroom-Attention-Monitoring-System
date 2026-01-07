@@ -84,3 +84,24 @@ This architecture ensures simplicity, real-time performance, and easy extensibil
 ---
 
 ## 📂 Project Structure
+
+├── app.py
+├── plot_attention.py
+├── attention_over_time.png
+├── attention_distribution.png
+├── requirements.txt
+├── README.md
+├── .gitignore
+
+---
+
+
+---
+
+## 🧭 How to Use
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/majiddkhan01-spec/Classroom-Attention-Monitoring-System.git
+cd Classroom-Attention-Monitoring-System
+
